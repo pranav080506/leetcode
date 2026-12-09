@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/pranav080506/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pranav080506/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/pranav080506/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/pranav080506/leetcode/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/pranav080506/leetcode/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/pranav080506/leetcode/tree/master/0217-contains-duplicate) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/pranav080506/leetcode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/pranav080506/leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranav080506/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/pranav080506/leetcode/tree/master/0202-happy-number) |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/pranav080506/leetcode/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/pranav080506/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/pranav080506/leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/pranav080506/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/pranav080506/leetcode/tree/master/0242-valid-anagram) |
@@ -228,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/pranav080506/leetcode/tree/master/1051-height-checker) |
 ## Stack
 |  |
@@ -306,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/pranav080506/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 ## Prefix Sum
 |  |
 | ------- |
