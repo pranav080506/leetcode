@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/pranav080506/leetcode/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/pranav080506/leetcode/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/pranav080506/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pranav080506/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/pranav080506/leetcode/tree/master/0056-merge-intervals) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/pranav080506/leetcode/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/pranav080506/leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/pranav080506/leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/pranav080506/leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranav080506/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
